@@ -47,6 +47,7 @@ const shadowforce78 = {
 **Langages**
 
 <img src="https://skillicons.dev/icons?i=c,cs,cpp,go,java,js,html,css,lua,powershell,py,r&perline=12" alt="languages" />
+<img src="https://wakatime.com/share/@SaumonDeLuxe/e243be15-dbb6-418b-bead-83a8c90a1fc1.png" />
 
 **Backend & Cloud**
 
